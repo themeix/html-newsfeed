@@ -1,0 +1,88 @@
+// color
+
+$primary:   #585a6e !default;
+$secondary:  #222222 !default;
+$danger:      #de2f23 !default;
+$success:    #048704 !default;
+$warning:    #ffcb04 !default;
+$info:       #f1f1ec !default;
+$dark:      #000000 !default;
+$light:      #ffffff !default;
+
+// Body
+
+$body-color:      $primary !default;
+
+// Typography
+
+$headings-color:              $secondary !default; 
+ 
+// Links
+
+$link-color: $secondary;
+$link-hover-color: $danger;
+
+// Breadcrumbs
+
+$breadcrumb-bg:                     $info !default; 
+
+// Dropdowns
+
+$dropdown-link-hover-color: $danger;
+$dropdown-link-hover-bg: $info;
+
+// Components
+
+$border-radius: 0 !default;
+$box-shadow: 0 0 40px rgba(59,60,74,.2);
+$custom-box-shadow: 0 1px 8px 0 rgba(0,0,0,.1);
+$border-color: rgba($secondary, 0.2);
+$border-width:  .1rem !default;  
+// typography
+
+$font-size-base:1rem !default;
+$line-height-base:  1.5 !default;
+$font-weight-normal: 400 !default; 
+$font-family-base:  'Barlow', sans-serif !default;  
+$headings-font-family:  'Barlow Condensed', sans-serif !default;  
+$headings-font-weight: 700 !default;
+$headings-line-height:    1.2 !default;
+$display-line-height: 1.1 !default; 
+$h1-font-size:                $font-size-base * 2.5 !default;
+$h2-font-size:                $font-size-base * 2 !default;
+$h3-font-size:                $font-size-base * 1.75 !default;
+$h4-font-size:                $font-size-base * 1.5 !default;
+$h5-font-size:                $font-size-base * 1.25 !default;
+$h6-font-size:                $font-size-base !default;
+
+// Spacing
+
+$spacer: 1.25rem;
+$spacers: () !default;
+$spacers: map-merge(
+  (
+    0: 0,
+    1: ($spacer *  1),
+    2: ($spacer *  1.5),
+    3: ($spacer * 2),
+    4: ($spacer * 2.5),
+    5: ($spacer * 3)
+  ),
+  $spacers
+);
+$container-max-widths: ( 
+  xl: 1190px
+) !default;
+
+
+// List group
+
+$list-group-border-color:    rgba($secondary, 0.2) !default;
+$list-group-border-width:     .1rem !default;
+$list-group-item-padding-y:    1rem !default; 
+$list-group-item-padding-x:     0 !default; 
+
+// Button + Form 
+
+$input-btn-padding-x:         1rem !default;
+$btn-font-weight:    $headings-font-weight !default; 
