@@ -15,27 +15,27 @@
     var File_Name = 'html-buzzfeednews.zip';
     var CSS_Files = [
  
-	'./assets/css/slick.css',
-	'./assets/css/aos.css',
-	'./assets/css/icofont.min.css',
-    './assets/css/lightbox.min.css', 
-    './assets/css/meanmenu.min.css', 
-	'./assets/css/prism.css', 
-
+	'./node_modules/@icon/icofont/icofont.css',
+    './node_modules/slick-carousel/slick/slick.css',
+    './node_modules/prismjs/themes/prism.css',
+    './node_modules/szmigiel-meanmenu/meanmenu.min.css',
+    './node_modules/lightbox2/dist/css/lightbox.min.css',
+    './node_modules/aos/dist/aos.css',
 		
     ];
     var JS_Files = [
-	'./assets/js/jquery-3.3.1.min.js',
-	'./assets/js/popper.min.js',
-	'./node_modules/bootstrap/dist/js/bootstrap.min.js',
-	'./assets/js/slick.min.js',  
-	'./assets/js/aos.min.js', 
-    './assets/js/jquery.fitvids.js', 
-    './assets/js/prism.js',     
-	'./assets/js/jquery.newsTicker.js', 	
-    './assets/js/lightbox.min.js',     
-    './assets/js/jquery.easing.min.js',     
-    './assets/js/jquery.meanmenu.min.js',     
+	'./node_modules/jquery/dist/jquery.min.js',
+	'./node_modules/@popperjs/core/dist/umd/popper.min.js',
+	'./node_modules/bootstrap/dist/js/bootstrap.min.js', 
+    './node_modules/jquery.easing/jquery.easing.min.js',       
+    './node_modules/slick-carousel/slick/slick.min.js',       
+    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
+    './node_modules/fitvids/dist/fitvids.min.js',    
+    './node_modules/prismjs/prism.js',    
+    './node_modules/lightbox2/dist/js/lightbox.min.js',    
+    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
+    './node_modules/aos/dist/aos.js',    
+    './node_modules/jquery-ticker/jquery.ticker.min.js',    
 	'./assets/js/app.js'
     ];
 	
@@ -49,17 +49,18 @@
     ];	
 	
     var Production_JS_Files = [
-	'./dist/production/assets/js/jquery-3.3.1.min.js',
-		'./dist/production/assets/js/popper.min.js',
-	'./node_modules/bootstrap/dist/js/bootstrap.min.js',
-	'./dist/production/assets/js/slick.min.js',  
-	'./dist/production/assets/js/aos.min.js', 
-    './dist/production/assets/js/jquery.fitvids.js', 
-    './dist/production/assets/js/prism.js',    
-	'./dist/production/assets/js/jquery.newsTicker.js', 
-    './dist/production/assets/js/lightbox.min.js', 
-    './dist/production/assets/js/jquery.easing.min.js', 
-    './dist/production/assets/js/jquery.meanmenu.min.js', 
+    './node_modules/jquery/dist/jquery.min.js',
+    './node_modules/@popperjs/core/dist/umd/popper.min.js',
+    './node_modules/bootstrap/dist/js/bootstrap.min.js', 
+    './node_modules/jquery.easing/jquery.easing.min.js',       
+    './node_modules/slick-carousel/slick/slick.min.js',       
+    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
+    './node_modules/fitvids/dist/fitvids.min.js',    
+    './node_modules/prismjs/prism.js',    
+    './node_modules/lightbox2/dist/js/lightbox.min.js',    
+    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
+    './node_modules/aos/dist/js/aos.js',    
+    './node_modules/jquery-ticker/jquery.ticker.min.js',
 	'./dist/production/assets/js/app.js'
  
     ];	

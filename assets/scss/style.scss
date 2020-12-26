@@ -176,13 +176,6 @@ dl, ol, ul{
         border-bottom: 0;
     }
 }
-
-.border,
-.border-bottom,
-.border-top.border-right,
-.border-left {
-    border-style: dotted !important; 
-}
 .preloader {
      position: fixed;
     left: 0;
@@ -283,6 +276,15 @@ display: inline-block;
     transform: rotate(360deg);
   }
 }
+@font-face {
+  font-family: "icofont";
+  src: url('./icofont.eot');
+  src: url('./icofont.eot?#iefix') format('eot'),
+    url('./icofont.woff2') format('woff2'),
+    url('./icofont.woff') format('woff'),
+    url('./icofont.ttf') format('truetype'),
+    url('./icofont.svg#icofont') format('svg');
+}
 .body-shape{
       font-size: 100%;
     font-weight: 400;
@@ -291,7 +293,7 @@ display: inline-block;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    background-image: url(../image/body-shape.svg);
+    background-image: url(../images/body-shape.svg);
     background-repeat: no-repeat;
     background-size: 1200px;
     background-position: right -300px top -200px;
@@ -866,7 +868,7 @@ display: inline-block;
 .faq-list{
   li{
     padding-left: 25px;
-    background-image: url(../image/arrow-orange.svg ); 
+    background-image: url(../images/arrow-orange.svg ); 
     background-position: center left;
     background-repeat: no-repeat;
     display:block;
