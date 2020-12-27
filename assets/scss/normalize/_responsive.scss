@@ -28,37 +28,6 @@
     justify-content: flex-end;
 	}
 }
-.navbar-nav {
-	span[data-toggle=dropdown] {
-    display: block;
-  }
-  .dropdown{
-  	> .dropdown-toggle::after {
-	    display:none;  
-	}
-	.submenu{
-		.dropdown-toggle::after {
-	    display:none;  
-	}
-	}
-  }
-  .dropdown-menu{
-    .show{
-      display:block !important;
-    }
-}
-
-}
-
-.navbar-nav{
-	margin-top:1rem; 
-}
-.search-modal{
-	position: absolute;
-	top:.1rem; 
-	left: 0; 
-}
-
 .header-navbar-bottom {
 	.modal { 
 	.modal-dialog {

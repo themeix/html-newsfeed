@@ -217,12 +217,6 @@
   src: local("Barlow Condensed ExtraBold"), local("BarlowCondensed-ExtraBold"), url(https://fonts.gstatic.com/s/barlowcondensed/v5/HTxwL3I-JCGChYJ8VI-L6OO_au7B47b1z3bWuQ.woff2) format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
-/*!
- * Bootstrap v5.0.0-beta1 (https://getbootstrap.com/)
- * Copyright 2011-2020 The Bootstrap Authors
- * Copyright 2011-2020 Twitter, Inc.
- * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
- */
 :root {
   --bs-blue: #0d6efd;
   --bs-indigo: #6610f2;
@@ -7682,10 +7676,7 @@ textarea.form-control-lg {
     display: none !important; } }
 
 /* ============================================== 
-  Table Content
-
- 
-  
+   Custom Css
 ============================================== */
 /* ============================================== 
   1. Normalize CSS 
@@ -7753,7 +7744,8 @@ img {
   max-width: 100%; }
 
 a {
-  transition: all .15s linear; }
+  transition: all .15s linear;
+  text-decoration: none; }
   a:hover, a:focus, a:active {
     text-decoration: none; }
 
@@ -7907,24 +7899,6 @@ dl, ol, ul {
   100% {
     transform: rotate(360deg); } }
 
-@font-face {
-  font-family: "icofont";
-  src: url("./icofont.eot");
-  src: url("./icofont.eot?#iefix") format("eot"), url("./icofont.woff2") format("woff2"), url("./icofont.woff") format("woff"), url("./icofont.ttf") format("truetype"), url("./icofont.svg#icofont") format("svg"); }
-
-.body-shape {
-  font-size: 100%;
-  font-weight: 400;
-  line-height: 1.6;
-  font-family: "Pensum Pro",serif;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background-image: url(../images/body-shape.svg);
-  background-repeat: no-repeat;
-  background-size: 1200px;
-  background-position: right -300px top -200px; }
-
 /* ============================================== 
   1. Header Area 
 ============================================== */
@@ -7947,11 +7921,8 @@ dl, ol, ul {
   .header-newsticker-menu .newsticker-list {
     margin: 0;
     margin-left: 1rem; }
-    .header-newsticker-menu .newsticker-list li {
-      margin-bottom: 3rem;
-      line-height: 2.2; }
-      .header-newsticker-menu .newsticker-list li a {
-        color: #585a6e; }
+    .header-newsticker-menu .newsticker-list li a {
+      color: #585a6e; }
   .header-newsticker-menu .newsticker-social ul {
     margin: 0; }
     .header-newsticker-menu .newsticker-social ul li a {
@@ -8052,42 +8023,6 @@ dl, ol, ul {
   background-color: rgba(34, 34, 34, 0.2);
   border-color: #de2f23;
   color: #de2f23; }
-
-.navbar-nav .dropdown-menu {
-  border: 0;
-  box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1); }
-
-.navbar-nav .dropdown .dropdown-menu .dropdown-toggle::after {
-  float: right;
-  position: relative;
-  top: .7rem; }
-
-.navbar-nav span[data-toggle="dropdown"] {
-  width: 2rem;
-  height: 2rem;
-  border-radius: .25rem;
-  background-color: rgba(0, 0, 0, 0.1);
-  position: absolute;
-  top: .5rem;
-  right: 1rem;
-  cursor: pointer;
-  z-index: 2;
-  display: none; }
-  .navbar-nav span[data-toggle="dropdown"]:after, .navbar-nav span[data-toggle="dropdown"]:before {
-    content: '';
-    width: 1rem;
-    height: .1rem;
-    background-color: #ffffff;
-    display: block;
-    position: absolute;
-    top: 50%;
-    left: .5rem; }
-  .navbar-nav span[data-toggle="dropdown"]:after {
-    transform: rotate(90deg);
-    display: none; }
-
-.navbar-nav span[aria-expanded="true"]:after {
-  display: block; }
 
 .search-modal a {
   color: #ffffff; }
@@ -8501,6 +8436,26 @@ dl, ol, ul {
         font-family: IcoFont; }
 
 /* ============================================== 
+  1. Contact Area 
+============================================== */
+.contact-box {
+  box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  padding: 2rem;
+  position: relative;
+  margin-bottom: 2rem; }
+  .contact-box .contact-border {
+    width: 100%;
+    height: .5rem;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-top-right-radius: .2rem;
+    border-top-left-radius: .2rem; }
+
+/* ============================================== 
   1. Login Area 
 ============================================== */
 .login-area {
@@ -8533,25 +8488,18 @@ dl, ol, ul {
          -moz-appearance: none;
               appearance: none; }
 
-/* ============================================== 
-  1. Contact Area 
-============================================== */
-.contact-box {
-  box-shadow: 0 1px 8px 0 rgba(0, 0, 0, 0.1);
-  background-color: #ffffff;
-  padding: 2rem;
-  position: relative;
-  margin-bottom: 2rem; }
-  .contact-box .contact-border {
-    width: 100%;
-    height: .5rem;
-    display: block;
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    border-top-right-radius: .2rem;
-    border-top-left-radius: .2rem; }
+.body-shape {
+  font-size: 100%;
+  font-weight: 400;
+  line-height: 1.6;
+  font-family: "Pensum Pro",serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: url(../images/body-shape.svg);
+  background-repeat: no-repeat;
+  background-size: 1200px;
+  background-position: right -300px top -200px; }
 
 /* ============================================== 
   1. Footer Area 
@@ -8606,20 +8554,6 @@ dl, ol, ul {
 @media only screen and (max-width: 991px) {
   .header-navbar-bottom .navbar {
     justify-content: flex-end; }
-  .navbar-nav span[data-toggle="dropdown"] {
-    display: block; }
-  .navbar-nav .dropdown > .dropdown-toggle::after {
-    display: none; }
-  .navbar-nav .dropdown .submenu .dropdown-toggle::after {
-    display: none; }
-  .navbar-nav .dropdown-menu .show {
-    display: block !important; }
-  .navbar-nav {
-    margin-top: 1rem; }
-  .search-modal {
-    position: absolute;
-    top: .1rem;
-    left: 0; }
   .header-navbar-bottom .modal .modal-dialog {
     margin-top: 30%; }
   .blog-style2 {

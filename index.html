@@ -23,7 +23,8 @@
                  <div class="header-newsticker-menu">
                  	  <div class="newsticker">
                  	  	<div class="newsticker-btn">Latest News</div>
-	                 	  <ul class="newsticker-list list-inline"> 
+	                 	  <div class="newsticker-list"> 
+	                 	  <ul class="list-inline"> 
 			    				<li>
 			    					<a href="#">A powerful, flexible and animated vertical news ticker plugin.</a>
 			    				</li>
@@ -37,12 +38,13 @@
 			    					<a href="#">Light-weight and optimized JQuery plugin.</a>
 			    				</li>
 		    				</ul>
+		    				</div>
                  	  </div>
                  	  <div class="newsticker-social">
              	  	    <ul class="list-inline">
-                         	<li class="list-inline-item"><a href="#"><i class="icofont-facebook"></i></a></li>
-                         	<li class="list-inline-item"><a href="#"><i class="icofont-twitter"></i></a></li>
-                         	<li class="list-inline-item"><a href="#"><i class="icofont-linkedin"></i></a></li>
+                         	<li class="list-inline-item"><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                         	<li class="list-inline-item"><a href="#"><i class="fab fa-twitter"></i></a></li>
+                         	<li class="list-inline-item"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
                          </ul>
                  	  </div>
                  </div>
@@ -61,31 +63,26 @@
         <div class="header-navbar-bottom"> 
              <div class="container"> 
                <nav class="navbar navbar-expand-lg">
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main_nav">
-    <span class="navbar-toggler-icon"></span>
-    <span class="navbar-toggler-icon"></span>
-    <span class="navbar-toggler-icon"></span>
-  </button>
   <div class="collapse navbar-collapse" id="main_nav">
 
 <ul class="navbar-nav mr-auto">
 	<li class="nav-item active"> <a class="nav-link" href="index.html">Home </a> </li>
 	<li class="nav-item dropdown">
-    <a class="nav-link dropdown-toggle" href="#">  Dropdowns  </a><span data-toggle="dropdown" aria-expanded="false"> </span>
+    <a class="nav-link dropdown-toggle" href="#">  Dropdowns  </a>
     <ul class="dropdown-menu">
 	  <li><a class="dropdown-item" href="#"> Submenu </a></li>
-	  <li><a class="dropdown-item dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false"> Submenu</a> 
+	  <li><a class="dropdown-item dropdown-toggle" href="#"> Submenu</a> 
 		 <ul class="submenu dropdown-menu">
 		    <li><a class="dropdown-item" href=""> Menu level 1</a></li>
 		    <li><a class="dropdown-item" href=""> Menu level 2</a></li>
-		    <li><a class="dropdown-item dropdown-toggle" href="" data-toggle="dropdown" aria-expanded="false"> Menu level 3 </a>
+		    <li><a class="dropdown-item dropdown-toggle" href="#"> Menu level 3 </a>
 				<ul class="submenu dropdown-menu">
-				    <li><a class="dropdown-item" href=""> Menu level 4</a></li>
-				    <li><a class="dropdown-item" href=""> Menu level 4</a></li>
+				    <li><a class="dropdown-item" href="#"> Menu level 4</a></li>
+				    <li><a class="dropdown-item" href="#"> Menu level 4</a></li>
 				</ul>
 		    </li>
-		    <li><a class="dropdown-item" href=""> Menu level 3</a></li>
-		    <li><a class="dropdown-item" href=""> Menu level 4</a></li>
+		    <li><a class="dropdown-item" href="#"> Menu level 3</a></li>
+		    <li><a class="dropdown-item" href="#"> Menu level 4</a></li>
 		 </ul>
 	  </li>
 	  <li><a class="dropdown-item" href="#">Sub Menu</a></li>
@@ -94,7 +91,7 @@
 </li>
 	
 	<li class="nav-item dropdown has-megamenu">
-	    <a class="nav-link dropdown-toggle" href="#"> Mega menu </a> <span data-toggle="dropdown" aria-expanded="false"> </span>
+	    <a class="nav-link dropdown-toggle" href="#"> Mega menu </a>
 	    <div class="dropdown-menu megamenu">
 		     <div class="row">
 		     	<div class="col-md-3">
@@ -141,7 +138,7 @@
             </div> 
 	</li>
 		<li class="nav-item dropdown">
-    <a class="nav-link dropdown-toggle" href="#">  Pages </a><span data-toggle="dropdown" aria-expanded="false"> </span>
+    <a class="nav-link dropdown-toggle" href="#">  Pages </a>
     <ul class="dropdown-menu">
 	  <li><a class="dropdown-item" href="about.html"> About Us </a></li>
 	  <li><a class="dropdown-item" href="author.html">Author</a></li>  
@@ -160,19 +157,17 @@
     <li class="nav-item"><a class="nav-link" href="login.html"> Login </a></li>
 </ul>
   </div> 
-   <div class="search-modal" data-toggle="modal" data-target="#search-modal"><a class="nav-link" href="#"> <i class="icofont-search-1"></i> </a></div>
+   <div class="search-modal" data-bs-toggle="modal" data-bs-target="#search-modal"><a class="nav-link" href="#"> <i class="fas fa-search"></i> </a></div>
 </nav>
-		<div class="modal fade" id="search-modal">
-			<button type="button" class="close" data-dismiss="modal" aria-label="Close">
-		          <span aria-hidden="true"><i class="icofont-close-line"></i></span>
-		        </button>
+		<div class="modal fade" id="search-modal" data-bs-backdrop="static">
+			<button type="button" class="btn-close" data-bs-dismiss="modal"></button>
 				  <div class="modal-dialog"> 
 				    <div class="modal-content">
 				      <div class="modal-body">
 		           <form class="forms">
 					    <div class="input-group">
 						  <div class="input-group-prepend">
-						    <span class="input-group-text"><i class="icofont-search"></i></span>
+						    <span class="input-group-text"><i class="fas fa-search"></i></span>
 						  </div>
 						  <input type="text" class="form-control" placeholder="Search Here">
 						</div>
@@ -454,11 +449,11 @@
                         <div class="wrapper"> 
                         	 <h4>Share you it?</h4>
                              <ul class="social-share list-inline">
-                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-fc"><i class="icofont-facebook"></i>Facebook</a></li>
-                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-twi"><i class="icofont-twitter"></i>Twitter</a></li>
-                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-lk"><i class="icofont-linkedin"></i>Linkedin</a></li>
-                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-ins"><i class="icofont-instagram"></i>Instagram</a></li>
-                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-rss"><i class="icofont-rss"></i>RSS</a></li>
+                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-fc"><i class="fab fa-facebook-f"></i>Facebook</a></li>
+                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-twi"><i class="fab fa-twitter"></i>Twitter</a></li>
+                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-lk"><i class="fab fa-linkedin-in"></i>Linkedin</a></li>
+                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-ins"><i class="fab fa-instagram"></i>Instagram</a></li>
+                             	<li class="list-inline-item"><a href="#" class="btn btn-primary btn-rss"><i class="fas fa-rss"></i>RSS</a></li>
                              </ul>
                         </div>
                     </article>
@@ -777,9 +772,9 @@
                     <div class="footer-widget">
                         <h3 class="footer-title">Sections</h3>
                         <ul class="footer-nav list-inline">
-                            <li><a href="#"><span class="icon"><i class="icofont-facebook"></i></span>Facebook</a></li>
-                            <li><a href="#"><span class="icon"><i class="icofont-twitter"></i></span>Twitter</a></li>
-                            <li><a href="#"><span class="icon"><i class="icofont-instagram"></i></span>Instagram</a></li>
+                            <li><a href="#"><span class="icon"><i class="fab fa-facebook-f"></i></span>Facebook</a></li>
+                            <li><a href="#"><span class="icon"><i class="fab fa-twitter"></i></span>Twitter</a></li>
+                            <li><a href="#"><span class="icon"><i class="fab fa-instagram"></i></span>Instagram</a></li>
                         </ul>
                     </div>
                 </div>
@@ -804,7 +799,7 @@
                 <div class="footer-copyright text-sm"> <span>&copy;2020 Copyright - Buzzfeednews</span></div>
             </div>
         </div>
-            <a href="#" class="footer-back"><i class="icofont-home"></i></a>
+            <a href="#" class="footer-back"><i class="fas fa-chevron-up"></i></a>
         </div>
     </footer>
     <!-- gulp:js -->

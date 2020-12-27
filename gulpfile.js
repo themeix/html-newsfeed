@@ -15,7 +15,7 @@
     var File_Name = 'html-buzzfeednews.zip';
     var CSS_Files = [
  
-	'./node_modules/@icon/icofont/icofont.css',
+	'./node_modules/@fortawesome/fontawesome-free/css/all.min.css',
     './node_modules/slick-carousel/slick/slick.css',
     './node_modules/prismjs/themes/prism.css',
     './node_modules/szmigiel-meanmenu/meanmenu.min.css',
@@ -40,27 +40,27 @@
     ];
 	
     var Production_CSS_Files = [
-	'./dist/production/assets/css/slick.css',
-	'./dist/production/assets/css/aos.css',
-	'./dist/production/assets/css/icofont.min.css',
-    './dist/production/assets/css/lightbox.min.css',
+    './dist/production/assets/css/all.min.css',
+    './dist/production/assets/css/slick.css',
+    './dist/production/assets/css/prism.css',
     './dist/production/assets/css/meanmenu.min.css',
-	'./dist/production/assets/css/prism.css',
+    './dist/production/assets/css/lightbox.min.css',
+    './dist/production/assets/css/aos.css',
     ];	
 	
     var Production_JS_Files = [
-    './node_modules/jquery/dist/jquery.min.js',
-    './node_modules/@popperjs/core/dist/umd/popper.min.js',
-    './node_modules/bootstrap/dist/js/bootstrap.min.js', 
-    './node_modules/jquery.easing/jquery.easing.min.js',       
-    './node_modules/slick-carousel/slick/slick.min.js',       
-    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
-    './node_modules/fitvids/dist/fitvids.min.js',    
-    './node_modules/prismjs/prism.js',    
-    './node_modules/lightbox2/dist/js/lightbox.min.js',    
-    './node_modules/szmigiel-meanmenu/jquery.meanmenu.min.js',    
-    './node_modules/aos/dist/js/aos.js',    
-    './node_modules/jquery-ticker/jquery.ticker.min.js',
+    './dist/production/assets/js/jquery.min.js',
+    './dist/production/assets/js/popper.min.js',
+    './dist/production/assets/js/bootstrap.min.js', 
+    './dist/production/assets/js/jquery.easing.min.js',       
+    './dist/production/assets/js/slick.min.js',       
+    './dist/production/assets/js/jquery.meanmenu.min.js',    
+    './dist/production/assets/js/fitvids.min.js',    
+    './dist/production/assets/js/prism.js',    
+    './dist/production/assets/js/lightbox.min.js',    
+    './dist/production/assets/js/jquery.meanmenu.min.js',    
+    './dist/production/assets/js/aos.js',    
+    './dist/production/assets/js/jquery.ticker.min.js', 
 	'./dist/production/assets/js/app.js'
  
     ];	
