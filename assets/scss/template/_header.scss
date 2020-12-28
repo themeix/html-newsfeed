@@ -11,8 +11,8 @@
          > .dropdown-menu{
               opacity:1; 
               visibility:visible;   
-              -webkit-transform: translateX(0%); 
-              transform: translateX(0%);  
+              -webkit-transform: translateY(0%); 
+              transform: translateY(0%);  
          }
     }
   }
@@ -32,9 +32,9 @@
      display:unset;
      opacity:0;
      visibility:hidden;  
-     -webkit-transform: translateX(-10%);
-      transform: translateX(-10%);
-     transition:all .3s linear;
+     -webkit-transform: translateY(-3%);
+      transform: translateY(-3%);
+     transition:$transition-base;
     li{
       position: relative; 
     }
