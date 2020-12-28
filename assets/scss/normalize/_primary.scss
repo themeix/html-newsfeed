@@ -103,7 +103,6 @@ dl, ol, ul{
         z-index: 1;
     }
 }
-
 .form-control {
     border-width: .1rem;
     height: auto;
@@ -115,6 +114,7 @@ dl, ol, ul{
     &:hover {
         box-shadow: none;
         outline: none; 
+        background-color:$info;
     }
 }
 .input-group .form-control {
@@ -125,7 +125,6 @@ dl, ol, ul{
         z-index: 2;
     }
 }
-
 .dropdown-menu {  
     outline:none; 
     .show{ 
@@ -154,6 +153,9 @@ dl, ol, ul{
     &:last-child {
         border-bottom: 0;
     }
+}
+.breadcrumb{
+  background-color:transparent;
 }
 .preloader {
      position: fixed;

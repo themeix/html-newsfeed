@@ -128,7 +128,7 @@
        padding-left:0; 
        padding:0;
     }
-    .modal{
+    #search-modal{
         background-color:$light; 
         .modal-dialog{    
              max-width: 800px;
@@ -150,7 +150,7 @@
             border:0;
           }
         }
-        .close{
+        .btn-close{
            position:absolute;
            right:2rem;
            top:2rem;
@@ -159,8 +159,7 @@
           height: 50px;
           border-radius: 50%;
           padding: 9px 10px;
-          font-size: $h3-font-size;
-          transition: all .3s linear; 
+          transition: $transition-base; 
           &:hover{
              transform:rotate(45deg);    
           }

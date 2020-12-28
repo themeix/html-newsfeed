@@ -137,6 +137,7 @@
        button{
         width: 100%;
         text-align: left; 
+        text-decoration: none;
           &:after{
             float: right;
                 position: relative;
@@ -144,20 +145,19 @@
           }
           &[aria-expanded="false"]{  
               &:after{ 
-              content:'\ef9a'; 
-               font-family:IcoFont; 
+              content:'\f068'; 
+              font-family:"Font Awesome 5 Free";
+              font-weight: 900;
             }
           }
            &[aria-expanded="true"]{ 
               &:after{ 
-              content:'\efc2'; 
-               font-family:IcoFont; 
+              content:'\f067'; 
+              font-family:"Font Awesome 5 Free";
+              font-weight: 900;
             }
           }
        }
-      }
-      .card-body{
-
       }
     }
 }
