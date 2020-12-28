@@ -20,8 +20,11 @@
     .dropdown{
       .dropdown-menu{ 
         .dropdown-toggle:after{ 
-           transform:rotate(-90deg);  
-      }
+           transform:rotate(-90deg);
+           float: right;    
+           position:relative;
+           top: .6rem;  
+         }
       }
     }
   .dropdown-menu{ 
@@ -232,4 +235,68 @@
 }
 .mean-container .mean-bar {
     z-index: 999;
+}
+.mean-container{
+    .mean-bar{
+        background:transparent;
+         .navbar-mobile{
+            margin-top: 8px;
+            display: inline-block;
+            img {
+                height: 30px;
+            }
+        }
+        .meanmenu-reveal{
+            padding-right: 0 !important; 
+            span{
+              background:$light;
+            }
+        }
+        .mean-nav{
+            background-color:$light;
+            box-shadow:$box-shadow;
+            position: absolute;
+            margin-top: 1rem;
+            ul{
+                border:0;
+                li{
+                    a{
+                       font-size: unset;
+                       padding: .8rem 1rem !important;
+                      display: block;
+                      &.dropdown-toggle:after{
+                         display: none;
+                      }
+                    }
+                    a.mean-expand{
+                       padding: .4rem!important;
+                       margin-top: .3rem;
+                    }
+                    li{
+                        a{
+                            padding: .8rem 2rem!important;
+                            opacity: 1;
+                        }
+                        li{
+                            a{
+                              padding: .8rem 2rem !important;  
+                            }
+                        }
+                    }
+                     &.active{
+                      a{
+                           background-color:transparent;
+                           border-bottom:0;
+                      }
+                  }
+                }
+            }
+        }       
+    }
+       .search-modal{
+          position: absolute;
+          right: 32px;
+          bottom: 6px;
+          z-index: 200000002;
+        }
 }
