@@ -34,8 +34,8 @@ $dropdown-link-hover-bg: $info;
 // Components
 
 $border-radius: 0 !default;
-$box-shadow: 0 0 40px rgba(59,60,74,.2);
-$custom-box-shadow: 0 1px 8px 0 rgba(0,0,0,.1);
+$box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+$box-shadow-lg:rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
 $border-color: rgba($secondary, 0.2);
 $border-width:  .1rem !default;  
 // typography

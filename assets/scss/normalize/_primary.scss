@@ -114,11 +114,9 @@ dl, ol, ul{
     &:active,
     &:hover {
         box-shadow: none;
-        outline: none;
-        background-color:$warning;  
+        outline: none; 
     }
 }
-
 .input-group .form-control {
 
     &:focus,
@@ -144,10 +142,6 @@ dl, ol, ul{
         }
     }
 }
-.megamenu{
-    padding:1rem 2rem;
-}
-
 .list-group-item {
     border-style: dotted;
     border-left: 0;

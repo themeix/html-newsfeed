@@ -2,6 +2,67 @@
 /* ============================================== 
   1. Header Area 
 ============================================== */
+ @media all and (min-width: 992px) {
+  .navbar{ padding-top: 0; padding-bottom: 0; }
+  .navbar .has-megamenu{position:static!important;} 
+  .navbar .megamenu{left:0; right:0; width:100%; padding:1rem 2rem;  }
+  .navbar-nav{
+    > li.dropdown:hover{
+         > .dropdown-menu{
+              opacity:1; 
+              visibility:visible;   
+              -webkit-transform: translateX(0%); 
+              transform: translateX(0%);  
+         }
+    }
+  }
+  .navbar-nav{    
+    .dropdown{
+      .dropdown-menu{ 
+        .dropdown-toggle:after{ 
+           transform:rotate(-90deg);  
+      }
+      }
+    }
+  .dropdown-menu{ 
+     margin:0;
+     display:unset;
+     opacity:0;
+     visibility:hidden;  
+     -webkit-transform: translateX(-10%);
+      transform: translateX(-10%);
+     transition:all .3s linear;
+    li{
+      position: relative; 
+    }
+    .dropdown-menu{
+      margin-left:0;  
+      margin-right: 0; 
+    }
+  } 
+  .nav-item{
+    .submenu{ 
+      display: unset;
+      opacity:0;
+       visibility:hidden; 
+       -webkit-transform: translateX(-10%);
+      transform: translateX(-10%);
+      left:100%; 
+      top:-7px;
+    }
+    .submenu-left{ 
+      right:100%; 
+      left:auto; 
+    }
+  }
+  .dropdown-menu > li:hover > .submenu{
+    visibility:visible;
+    opacity:1;
+    -webkit-transform: translateX(0%);
+      transform: translateX(0%);
+  }
+}
+}
 .header-navbar-top{
   background-color:$info;
 }
@@ -63,6 +124,7 @@
 .header-navbar-bottom{
     background-color:$primary;
     .navbar{
+      width: 100%;
        padding-left:0; 
        padding:0;
     }
@@ -117,7 +179,7 @@
     height: 2.75rem;
     display: block;
     cursor: pointer;
-    background-color: $white;
+    background-color: $light;
     z-index: 500;  
     transition: all .3s linear; 
     position:relative;
@@ -140,6 +202,7 @@
    }
  
 }
+.header-navbar-bottom{
 .navbar-nav{
   >li{
     >a{
@@ -167,64 +230,7 @@
     color:$light; 
    }
 }
- @media all and (min-width: 992px) {
-  .navbar{ padding-top: 0; padding-bottom: 0; }
-  .navbar .has-megamenu{position:static!important;} 
-  .navbar .megamenu{left:0; right:0; width:100%; padding:1rem 2rem;  }
-  .navbar-nav{
-    > li.dropdown:hover{
-         > .dropdown-menu{
-              opacity:1; 
-              visibility:visible;   
-              -webkit-transform: translateX(0%); 
-              transform: translateX(0%);  
-         }
-    }
-  }
-  .navbar-nav{    
-    .dropdown{
-      .dropdown-menu{ 
-        .dropdown-toggle:after{ 
-           transform:rotate(-90deg);  
-      }
-      }
-    }
-  .dropdown-menu{ 
-     margin:0;
-     display:unset;
-     opacity:0;
-     visibility:hidden;  
-     -webkit-transform: translateX(-10%);
-      transform: translateX(-10%);
-     transition:all .3s linear;
-    li{
-      position: relative; 
-    }
-    .dropdown-menu{
-      margin-left:0;  
-      margin-right: 0; 
-    }
-  } 
-  .nav-item{
-    .submenu{ 
-      display: unset;
-      opacity:0;
-       visibility:hidden; 
-       -webkit-transform: translateX(-10%);
-      transform: translateX(-10%);
-      left:100%; 
-      top:-7px;
-    }
-    .submenu-left{ 
-      right:100%; 
-      left:auto; 
-    }
-  }
-  .dropdown-menu > li:hover > .submenu{
-    visibility:visible;
-    opacity:1;
-    -webkit-transform: translateX(0%);
-      transform: translateX(0%);
-  }
 }
+.mean-container .mean-bar {
+    z-index: 999;
 }
