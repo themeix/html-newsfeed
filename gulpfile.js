@@ -46,6 +46,7 @@
     './dist/production/assets/css/meanmenu.min.css',
     './dist/production/assets/css/lightbox.min.css',
     './dist/production/assets/css/aos.css',
+    './dist/production/assets/css/style.css',
     ];	
 	
     var Production_JS_Files = [

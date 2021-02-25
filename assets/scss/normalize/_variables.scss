@@ -1,17 +1,17 @@
 // color
 
-$primary:   #585a6e !default;
-$secondary:  #222222 !default;
-$danger:      #de2f23 !default;
-$success:    #048704 !default;
-$warning:    #ffcb04 !default;
-$info:       #f1f1ec !default;
+$primary:   #3366FF !default;
+$secondary:  #091A7A !default;
+$danger:      #FF3E30 !default;
+$success:    #8CBA03 !default;
+$warning:    #FFB135 !default;
+$info:       #00B6FF !default;
 $dark:      #000000 !default;
 $light:      #ffffff !default;
 
 // Body
 
-$body-color:      $primary !default;
+$body-color:   lighten($dark, 40%)!default;
 
 // Typography
 
@@ -42,10 +42,10 @@ $border-width:  .1rem !default;
 // typography
 
 $font-size-base:1rem !default;
-$line-height-base:  1.5 !default;
+$line-height-base:  1.7 !default;
 $font-weight-normal: 400 !default; 
-$font-family-base:  'Barlow', sans-serif !default;  
-$headings-font-family:  'Barlow Condensed', sans-serif !default;  
+$font-family-base:  'Noto Sans', sans-serif !default;  
+$headings-font-family:  'Noto Sans', sans-serif !default;  
 $headings-font-weight: 700 !default;
 $headings-line-height:    1.2 !default;
 $display-line-height: 1.1 !default; 

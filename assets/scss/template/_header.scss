@@ -67,7 +67,7 @@
 }
 }
 .header-navbar-top{
-  background-color:$info;
+  background-color:lighten($primary, 35%);
 }
 .header-newsticker-menu{
   display:flex; 
@@ -139,18 +139,20 @@
               border:0;
             }
             .forms{
-              border:.1rem solid $gray-400; 
+              
             }
             .form-control{
                 padding: 1rem 1rem;
-                padding-left:0;
+             
                 background-color:$gray-100; 
-                font-size:$h4-font-size;
+                font-size:$h5-font-size;
            }
            .input-group-text {
-            background-color:$gray-100;   
-            padding: 1rem 1rem;
-            border:0;
+            background-color:$primary;
+            color: $white;   
+            padding: 1rem 2rem;
+            border:none;
+           
           }
         }
         .btn-close{
@@ -211,18 +213,18 @@
       padding:1rem 2rem !important;
       color:$light;
       border-bottom:.1rem solid transparent; 
-      font-weight-bold:$font-weight-bold; 
+      font-weight:$font-weight-bold; 
       &:hover{
-         background-color:rgba($secondary, 0.2); 
+         background-color:darken($primary, 10%);
          border-color:$danger; 
-         color:$danger;
+         color:lighten($primary, 60%);
       }
     }
     &.active {
       a{
-        background-color:rgba($secondary, 0.2);  
+        background-color:darken($primary, 10%);
         border-color:$danger;
-        color:$danger;
+        color:lighten($primary, 60%);
       }
     }
   }

@@ -7,6 +7,7 @@
 html {
     scroll-behavior: smooth;
 }
+ 
 body::-webkit-scrollbar {
     width: .5rem;
 }
@@ -29,6 +30,12 @@ body::-webkit-scrollbar-thumb {
 ::selection {
   background-color: $danger;  
   color:$light;
+}
+.badge {
+  color: $white!important;
+}
+.bg-primary-light {
+  background-color: lighten($primary, 35%);
 }
 button,
 a.btn,.badge { 
@@ -106,15 +113,14 @@ dl, ol, ul{
 .form-control {
     border-width: .1rem;
     height: auto;
-    border: 0;
-    background-color:$info; 
+ 
+ 
     transition: all .15s linear; 
     &:focus,
     &:active,
     &:hover {
-        box-shadow: none;
-        outline: none; 
-        background-color:$info;
+     
+      
     }
 }
 .input-group .form-control {
