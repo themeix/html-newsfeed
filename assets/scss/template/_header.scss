@@ -210,9 +210,9 @@
 .navbar-nav{
   >li{
     >a{
-      padding:1rem 2rem !important;
+      padding:0.8rem 2rem !important;
       color:$light;
-      border-bottom:.1rem solid transparent; 
+      border-bottom:.2rem solid transparent; 
       font-weight:$font-weight-bold; 
       &:hover{
          background-color:darken($primary, 10%);

@@ -23,7 +23,7 @@
   "dependencies": {
     "jquery": "^3.5.1",
     "bootstrap": "^5.0.0-beta2",
-    "@popperjs/core": "^2.6.0",
+    "@popperjs/core": "^2.8.4",
     "szmigiel-meanmenu": "^1.0.2",
     "jquery.easing": "^1.4.1",
     "aos": "^2.3.4",

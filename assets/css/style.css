@@ -7873,9 +7873,9 @@ dl, ol, ul {
       top: 29px; }
 
 .header-navbar-bottom .navbar-nav > li > a {
-  padding: 1rem 2rem !important;
+  padding: 0.8rem 2rem !important;
   color: #ffffff;
-  border-bottom: .1rem solid transparent;
+  border-bottom: .2rem solid transparent;
   font-weight: 700; }
   .header-navbar-bottom .navbar-nav > li > a:hover {
     background-color: #0040ff;
@@ -7993,10 +7993,18 @@ dl, ol, ul {
       .author-name .avata-img .avata:nth-child(2) {
         margin-left: -10px; }
   .author-name a {
-    margin-left: 15px;
+    margin-right: 5px;
     color: #666666; }
     .author-name a:hover {
       color: #FF3E30; }
+
+.author-block li img {
+  height: 25px;
+  width: 25px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  margin-right: 5px; }
 
 .author-name-full {
   font-family: "Noto Sans", sans-serif;
