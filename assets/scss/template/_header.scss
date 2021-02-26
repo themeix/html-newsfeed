@@ -125,7 +125,7 @@
    }
 }
 .header-navbar-bottom{
-    background-color:$primary;
+    background-color:$white;
     .navbar{
       width: 100%;
        padding-left:0; 
@@ -177,6 +177,7 @@
     left:0;
     right:0;
     z-index:99999; 
+    transition: all ease 500ms;
 }
 .navbar-toggler{    
     width: 2.75rem;
@@ -211,20 +212,22 @@
   >li{
     >a{
       padding:0.8rem 2rem !important;
-      color:$light;
+      color:$secondary;
       border-bottom:.2rem solid transparent; 
       font-weight:$font-weight-bold; 
+      text-transform: uppercase;
+      font-size: 15px;
       &:hover{
-         background-color:darken($primary, 10%);
-         border-color:$danger; 
-         color:lighten($primary, 60%);
+        
+         
+         color:$primary;
       }
     }
     &.active {
       a{
-        background-color:darken($primary, 10%);
-        border-color:$danger;
-        color:lighten($primary, 60%);
+       
+        border-color:$primary;
+        color:$primary;
       }
     }
   }

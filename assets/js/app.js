@@ -4,7 +4,7 @@
 
     /*  Fixed Header*/
     $(window).scroll(function() {
-        if ($(this).scrollTop() > 90) {
+        if ($(this).scrollTop() > 210) {
             $(".header-navbar-bottom").addClass("fixed");
         } else {
             $(".header-navbar-bottom").removeClass("fixed");
