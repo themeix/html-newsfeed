@@ -8081,7 +8081,6 @@ blockquote {
   margin-right: 5px; }
 
 .author-name-full {
-  font-family: "Nunito", sans-serif;
   display: flex;
   margin: 0 1rem .5rem 0; }
   .author-name-full .avata {
@@ -8096,8 +8095,6 @@ blockquote {
     margin-right: 1rem;
     -o-object-fit: cover;
        object-fit: cover; }
-  .author-name-full .content span {
-    display: block; }
 
 .blog-style1 {
   border: 0;
