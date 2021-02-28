@@ -66,9 +66,7 @@
   }
 }
 }
-.header-navbar-top{
-  background-color:lighten($primary, 35%);
-}
+ 
 .header-newsticker-menu{
   display:flex; 
   justify-content: space-between; 
@@ -87,10 +85,13 @@
    .newsticker-list{
      margin:0;
      margin-left:1rem;
-      li{  
+     
         a{
-            color:$primary;  
-        }
+            color:$body-color;  
+            &:hover {
+              color:$danger;
+            }
+       
       }
    }
 
@@ -99,14 +100,19 @@
           margin:0;  
          li{
           a{
-            border: .1rem solid $primary;
+            
             width: 1.8rem;
             height: 1.8rem;
             display: block;
             border-radius: 50%;
-            color: $primary;
-            line-height:1.6;
+            color: $white;
+            line-height:1.8;
             text-align: center; 
+            background-color: $secondary;
+            &:hover {
+              background-color:$danger;
+              
+            }
           }
          }
         
@@ -132,7 +138,8 @@
        padding:0;
     }
     #search-modal{
-        background-color:$light; 
+     
+        background-color:$white; 
         .modal-dialog{    
              max-width: 800px;
             .modal-content{  
@@ -148,10 +155,11 @@
                 font-size:$h5-font-size;
            }
            .input-group-text {
-            background-color:$primary;
-            color: $white;   
+            background-color:$light;
+            border:1px solid #ced4da;
+            color: $body-color;   
             padding: 1rem 2rem;
-            border:none;
+           
            
           }
         }
@@ -234,7 +242,7 @@
   }
 .search-modal{
    a{
-    color:$light; 
+    color:$secondary; 
    }
 }
 }

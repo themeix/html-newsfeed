@@ -3,7 +3,7 @@
   1. Footer Area 
 ============================================== */
 .footer-area{
-  background-color:lighten($primary, 35%);
+  background-color:$white;
 }
 .footer-widget {
     .footer-nav {
@@ -11,14 +11,34 @@
             margin: .5rem 2rem .5rem 0;
 
             a {
-                font-weight: $headings-font-weight;
+              transition: all ease 500ms;
+                color : $body-color;
             }
 
-            .icon {
-                margin-right: .5rem;
+            .icon {                
                 display: inline-block;
+                color:lighten($primary, 30%);
+                margin-right: 10px;
+             
+            }
+            &:hover {
+              a {
+                transition: all ease 500ms;
+                color: $danger;
+              }
+
+i {
+  transition: all ease 500ms;
+  color: $danger;
+}
+
             }
         }
+    }
+    .icon-style-1 {
+      color:lighten($primary, 30%);
+      margin-right: 10px;
+      transition: all ease 500ms;
     }
 }
 
@@ -43,13 +63,4 @@
     &.show{
       display:block; 
     }
-}
-.footer-copyright{
-  display: -ms-flexbox;
-    display: flex;
-      -ms-flex-align: end;
-    align-items: flex-end;
-        -ms-flex-pack: end;
-    justify-content: flex-end;
-    height:100%;
 }

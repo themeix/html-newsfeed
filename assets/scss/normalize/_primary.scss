@@ -22,15 +22,7 @@ body::-webkit-scrollbar-thumb {
     border-radius: .1rem;
     color:$light; 
 }
-::-moz-selection { 
-  background-color: $danger;
-  color:$light;
-}
-
-::selection {
-  background-color: $danger;  
-  color:$light;
-}
+ 
 .badge {
   color: $white!important;
 }
@@ -260,3 +252,7 @@ display: inline-block;
     transform: rotate(360deg);
   }
 }
+
+
+ 
+ 

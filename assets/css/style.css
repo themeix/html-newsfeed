@@ -7535,14 +7535,6 @@ body::-webkit-scrollbar-thumb {
   border-radius: .1rem;
   color: #F0F2F7; }
 
-::-moz-selection {
-  background-color: #FF3E30;
-  color: #F0F2F7; }
-
-::selection {
-  background-color: #FF3E30;
-  color: #F0F2F7; }
-
 .badge {
   color: #fff !important; }
 
@@ -7784,9 +7776,6 @@ dl, ol, ul {
     opacity: 1;
     transform: translateX(0%); } }
 
-.header-navbar-top {
-  background-color: #e6ecff; }
-
 .header-newsticker-menu {
   display: flex;
   justify-content: space-between;
@@ -7803,19 +7792,23 @@ dl, ol, ul {
   .header-newsticker-menu .newsticker-list {
     margin: 0;
     margin-left: 1rem; }
-    .header-newsticker-menu .newsticker-list li a {
-      color: #3366FF; }
+    .header-newsticker-menu .newsticker-list a {
+      color: #666666; }
+      .header-newsticker-menu .newsticker-list a:hover {
+        color: #FF3E30; }
   .header-newsticker-menu .newsticker-social ul {
     margin: 0; }
     .header-newsticker-menu .newsticker-social ul li a {
-      border: 0.1rem solid #3366FF;
       width: 1.8rem;
       height: 1.8rem;
       display: block;
       border-radius: 50%;
-      color: #3366FF;
-      line-height: 1.6;
-      text-align: center; }
+      color: #fff;
+      line-height: 1.8;
+      text-align: center;
+      background-color: #091A7A; }
+      .header-newsticker-menu .newsticker-social ul li a:hover {
+        background-color: #FF3E30; }
 
 .header-navbar-middle .navbar-brand-wrapper {
   justify-content: space-between;
@@ -7832,7 +7825,7 @@ dl, ol, ul {
     padding-left: 0;
     padding: 0; }
   .header-navbar-bottom #search-modal {
-    background-color: #F0F2F7; }
+    background-color: #fff; }
     .header-navbar-bottom #search-modal .modal-dialog {
       max-width: 800px; }
       .header-navbar-bottom #search-modal .modal-dialog .modal-content {
@@ -7842,10 +7835,10 @@ dl, ol, ul {
         background-color: #f8f9fa;
         font-size: 1.25rem; }
       .header-navbar-bottom #search-modal .modal-dialog .input-group-text {
-        background-color: #3366FF;
-        color: #fff;
-        padding: 1rem 2rem;
-        border: none; }
+        background-color: #F0F2F7;
+        border: 1px solid #ced4da;
+        color: #666666;
+        padding: 1rem 2rem; }
     .header-navbar-bottom #search-modal .btn-close {
       position: absolute;
       right: 2rem;
@@ -7905,7 +7898,7 @@ dl, ol, ul {
   color: #3366FF; }
 
 .header-navbar-bottom .search-modal a {
-  color: #F0F2F7; }
+  color: #091A7A; }
 
 .mean-container .mean-bar {
   z-index: 999; }
@@ -8498,15 +8491,28 @@ dl, ol, ul {
   1. Footer Area 
 ============================================== */
 .footer-area {
-  background-color: #e6ecff; }
+  background-color: #fff; }
 
 .footer-widget .footer-nav li {
   margin: .5rem 2rem .5rem 0; }
   .footer-widget .footer-nav li a {
-    font-weight: 700; }
+    transition: all ease 500ms;
+    color: #666666; }
   .footer-widget .footer-nav li .icon {
-    margin-right: .5rem;
-    display: inline-block; }
+    display: inline-block;
+    color: #ccd9ff;
+    margin-right: 10px; }
+  .footer-widget .footer-nav li:hover a {
+    transition: all ease 500ms;
+    color: #FF3E30; }
+  .footer-widget .footer-nav li:hover i {
+    transition: all ease 500ms;
+    color: #FF3E30; }
+
+.footer-widget .icon-style-1 {
+  color: #ccd9ff;
+  margin-right: 10px;
+  transition: all ease 500ms; }
 
 .footer-brand {
   width: 16rem;
@@ -8528,12 +8534,6 @@ dl, ol, ul {
   display: none; }
   .footer-back.show {
     display: block; }
-
-.footer-copyright {
-  display: flex;
-  align-items: flex-end;
-  justify-content: flex-end;
-  height: 100%; }
 
 /* ============================================== 
   Responsive CSS 
