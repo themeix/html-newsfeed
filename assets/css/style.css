@@ -7800,6 +7800,8 @@ dl, ol, ul {
 
 .header-navbar-middle .navbar-brand-wrapper .navbar-brand {
   max-width: 15rem; }
+  .header-navbar-middle .navbar-brand-wrapper .navbar-brand img {
+    max-height: 40px; }
 
 .header-navbar-bottom {
   background-color: #fff; }
@@ -8505,9 +8507,9 @@ dl, ol, ul {
 .footer-back {
   width: 40px;
   height: 40px;
-  border-radius: 1rem;
-  background-color: #00B6FF;
-  color: #F0F2F7;
+  border-radius: 50%;
+  background-color: #FF3E30;
+  color: #fff;
   display: block;
   right: 30px;
   bottom: 30px;
@@ -8517,6 +8519,9 @@ dl, ol, ul {
   display: none; }
   .footer-back.show {
     display: block; }
+  .footer-back:hover {
+    color: #fff;
+    background-color: #3366FF; }
 
 /* ============================================== 
   Responsive CSS 

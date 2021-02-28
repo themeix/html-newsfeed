@@ -124,6 +124,9 @@
      
         .navbar-brand{ 
            max-width:15rem; 
+           img {
+             max-height: 40px;
+           }
         }
    }
 }
