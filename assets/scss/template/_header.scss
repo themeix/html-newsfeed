@@ -27,6 +27,9 @@
          }
       }
     }
+    .dropdown-menu.megamenu {
+      padding: 1rem 2rem;
+    }
   .dropdown-menu{ 
      margin:0;
      display:unset;
@@ -35,6 +38,12 @@
      -webkit-transform: translateY(-3%);
       transform: translateY(-3%);
      transition:$transition-base;
+
+     border: 0;
+     padding: 0;    
+     
+     box-shadow: $box-shadow;
+
     li{
       position: relative; 
     }
@@ -78,6 +87,7 @@
    }
    .newsticker-btn{
       padding:.2rem 1rem; 
+      padding-left:0;
        color:$danger; 
        font-weight:$font-weight-bold;
        border-right:1px solid rgba($black , 0.2); 
