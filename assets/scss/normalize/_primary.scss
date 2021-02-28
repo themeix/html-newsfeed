@@ -253,6 +253,21 @@ display: inline-block;
   }
 }
 
+.image-hover-style-1 {
+  overflow: hidden;
+  border-radius: $border-radius;
+  img {
+    transform: scale(1);
+    transition: all .3s ease-in-out;
+   
+    &:hover {
+      transform: scale(1.03);
+    
+    }
+  }
 
+
+
+}
  
  

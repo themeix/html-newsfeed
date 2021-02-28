@@ -7726,6 +7726,15 @@ dl, ol, ul {
   100% {
     transform: rotate(360deg); } }
 
+.image-hover-style-1 {
+  overflow: hidden;
+  border-radius: 8px; }
+  .image-hover-style-1 img {
+    transform: scale(1);
+    transition: all .3s ease-in-out; }
+    .image-hover-style-1 img:hover {
+      transform: scale(1.03); }
+
 /* ============================================== 
   1. Header Area 
 ============================================== */
