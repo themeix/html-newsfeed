@@ -121,10 +121,7 @@
 }
 .header-navbar-middle{ 
      .navbar-brand-wrapper{
-       justify-content: space-between;
-       align-items: center;
-       display:flex;
-       padding:2rem 0;
+     
         .navbar-brand{ 
            max-width:15rem; 
         }
@@ -262,7 +259,7 @@
         .meanmenu-reveal{
             padding-right: 0 !important; 
             span{
-              background:$light;
+              background:$secondary;
             }
         }
         .mean-nav{

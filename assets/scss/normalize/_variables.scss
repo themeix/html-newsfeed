@@ -1,28 +1,4 @@
-// color
-:root, [data-theme="default"] {
-  --primary:   #3366FF;
-  --secondary:  #091A7A ;
-  --danger:      #FF3E30;
-  --success:    #8CBA03 ;
-  --warning:    #FFB135;
-  --info:       #00B6FF;
-  --dark:      #000000 ;
-  --light:      #ffffff;
-}
-
-@supports (--css: variables) {
-  [data-theme="dark"] {
-    --primary:   #3366FF;
-    --secondary:  #091A7A ;
-    --danger:      #FF3E30;
-    --success:    #8CBA03 ;
-    --warning:    #FFB135;
-    --info:       #00B6FF;
-    --dark:      #000000 ;
-    --light:      #ffffff;
  
-  }
-  }
 
 $primary:   #3366FF !default;
 $secondary:  #091A7A !default;

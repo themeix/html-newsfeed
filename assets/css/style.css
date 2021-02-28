@@ -1,27 +1,6 @@
 /* ============================================== 
   Basic CSS 
 ============================================== */
-:root, [data-theme="default"] {
-  --primary:   #3366FF;
-  --secondary:  #091A7A ;
-  --danger:      #FF3E30;
-  --success:    #8CBA03 ;
-  --warning:    #FFB135;
-  --info:       #00B6FF;
-  --dark:      #000000 ;
-  --light:      #ffffff; }
-
-@supports (--css: variables) {
-  [data-theme="dark"] {
-    --primary:   #3366FF;
-    --secondary:  #091A7A ;
-    --danger:      #FF3E30;
-    --success:    #8CBA03 ;
-    --warning:    #FFB135;
-    --info:       #00B6FF;
-    --dark:      #000000 ;
-    --light:      #ffffff; } }
-
 :root {
   --bs-blue: #0d6efd;
   --bs-indigo: #6610f2;
@@ -7539,7 +7518,7 @@ body::-webkit-scrollbar-thumb {
   color: #fff !important; }
 
 .bg-primary-light {
-  background-color: #e6ecff; }
+  background-color: #445ef1; }
 
 button i[class*='icofont'],
 a.btn i[class*='icofont'], .badge i[class*='icofont'] {
@@ -7819,13 +7798,8 @@ dl, ol, ul {
       .header-newsticker-menu .newsticker-social ul li a:hover {
         background-color: #FF3E30; }
 
-.header-navbar-middle .navbar-brand-wrapper {
-  justify-content: space-between;
-  align-items: center;
-  display: flex;
-  padding: 2rem 0; }
-  .header-navbar-middle .navbar-brand-wrapper .navbar-brand {
-    max-width: 15rem; }
+.header-navbar-middle .navbar-brand-wrapper .navbar-brand {
+  max-width: 15rem; }
 
 .header-navbar-bottom {
   background-color: #fff; }
@@ -7922,7 +7896,7 @@ dl, ol, ul {
   .mean-container .mean-bar .meanmenu-reveal {
     padding-right: 0 !important; }
     .mean-container .mean-bar .meanmenu-reveal span {
-      background: #F0F2F7; }
+      background: #091A7A; }
   .mean-container .mean-bar .mean-nav {
     background-color: #F0F2F7;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
@@ -7970,7 +7944,7 @@ dl, ol, ul {
   font-size: 0.875rem;
   font-weight: 700; }
   .section-title-link svg {
-    color: var(--text-color-dark);
+    fill: #bbc4fa;
     width: 12px;
     height: 12px;
     margin-left: 4px;
@@ -7978,9 +7952,9 @@ dl, ol, ul {
     margin-right: 4px;
     transform: translate3d(0, 0, 0); }
   .section-title-link:hover {
-    color: var(--danger); }
+    color: #FF3E30; }
     .section-title-link:hover svg {
-      color: var(--theme-color);
+      fill: #FF3E30;
       transform: translate3d(4px, 0, 0); }
 
 .feature-image {
@@ -8509,7 +8483,7 @@ dl, ol, ul {
     color: #666666; }
   .footer-widget .footer-nav li .icon {
     display: inline-block;
-    color: #ccd9ff;
+    color: #d3d9fc;
     margin-right: 10px; }
   .footer-widget .footer-nav li:hover a {
     transition: all ease 500ms;
@@ -8519,7 +8493,7 @@ dl, ol, ul {
     color: #FF3E30; }
 
 .footer-widget .icon-style-1 {
-  color: #ccd9ff;
+  color: #d3d9fc;
   margin-right: 10px;
   transition: all ease 500ms; }
 
