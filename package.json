@@ -32,7 +32,8 @@
     "fitvids": "^2.1.1",
     "prismjs": "^1.22.0",
     "@fortawesome/fontawesome-free": "^5.15.1",
-    "lightbox2": "^2.11.3"
+    "lightbox2": "^2.11.3",
+    "lazysizes": "^5.3.0"
   },
   "devDependencies": {
     "ansi-colors": "^4.1.1",
