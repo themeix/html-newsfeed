@@ -53,7 +53,7 @@ $('.feature-slider').slick({
     /*  newsticker  */
 $('.newsticker-list').ticker({
   random:        false, 
-  itemSpeed:     3000,  
+  itemSpeed:     30000,  
   cursorSpeed:   50,    
   pauseOnHover:  true, 
   finishOnHover: false,  

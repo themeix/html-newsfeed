@@ -1,17 +1,33 @@
 /* ============================================== 
   Media Query : 1200px
 ============================================== */
-@media only screen and (max-width:1200px) {
+@media only screen and (max-width:1199px) {
+	.header-navbar-bottom .navbar-nav>li>a {
+		padding: .8rem 1rem!important;
+	}
 
+	.subscription-from {
+		.input-group {
+			display: block;
+			
+			input{
+				width: 100%;
+				border-radius: $border-radius!important;
+				margin-bottom: 15px;
+			}
+			button {
+				width: 100%;
+			}
+		}
+	}
 
-
-
-
-
-
-
-
+ 
 }
+
+
+
+
+ 
 
 
 
@@ -49,13 +65,7 @@
 		}
 	}
 }
-.header-newsticker-menu{
-	.newsticker-social ul li a{
-		width:unset;
-		height:unset;
-		border: 0; 
-	}
-}  
+  
 .support-filter{
 	display: block;
 }
@@ -70,7 +80,20 @@
 
 
 
-
+.subscription-from {
+	.input-group {
+		display: block;
+		
+		input{
+			width: 100%;
+			border-radius: $border-radius!important;
+			margin-bottom: 15px;
+		}
+		button {
+			width: 100%;
+		}
+	}
+}
 
 
 
