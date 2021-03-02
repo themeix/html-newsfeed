@@ -431,21 +431,33 @@
     border: 0;
     position: relative;
     transition: $transition-base;
-     box-shadow: $box-shadow;
+    
      .avata-image{
         width: 50px;
         height: 50px;
      }
 }
 .comment__item{
-   .avatar{
+   .comment-avatar{
       img{
         width:50px;
         height:50px;
       }
    }
 }
-
+ul.entry-comment {
+  ul, ol {
+    list-style: none;
+    margin-left :30px;
+  }
+   .comment-content {
+    ul, ol {
+      list-style: disc;
+      margin-left :10px;
+      margin-bottom: 15px;
+    } 
+   }
+}
 
 
 

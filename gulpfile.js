@@ -21,7 +21,7 @@
     './node_modules/szmigiel-meanmenu/meanmenu.min.css',
     './node_modules/lightbox2/dist/css/lightbox.min.css',
     './node_modules/aos/dist/aos.css',
-		
+    './node_modules/typography-fix/css/typofix.css',		
     ];
     var JS_Files = [
 	'./node_modules/jquery/dist/jquery.min.js',

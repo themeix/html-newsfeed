@@ -8331,15 +8331,23 @@ blockquote {
 .entry-author-bio {
   border: 0;
   position: relative;
-  transition: all 0.2s ease-in-out;
-  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px; }
+  transition: all 0.2s ease-in-out; }
   .entry-author-bio .avata-image {
     width: 50px;
     height: 50px; }
 
-.comment__item .avatar img {
+.comment__item .comment-avatar img {
   width: 50px;
   height: 50px; }
+
+ul.entry-comment ul, ul.entry-comment ol {
+  list-style: none;
+  margin-left: 30px; }
+
+ul.entry-comment .comment-content ul, ul.entry-comment .comment-content ol {
+  list-style: disc;
+  margin-left: 10px;
+  margin-bottom: 15px; }
 
 .after-shape {
   position: relative;
