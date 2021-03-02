@@ -7731,6 +7731,53 @@ blockquote {
   blockquote p {
     display: inline; }
 
+.bg-hover-danger:hover {
+  background-color: #FF3E30 !important; }
+
+.bg-hover-primary:hover {
+  background-color: #3366FF !important; }
+
+.bg-hover-secondary:hover {
+  background-color: #091A7A !important; }
+
+.bg-hover-light:hover {
+  background-color: #F0F2F7 !important; }
+
+.bg-hover-info:hover {
+  background-color: #00B6FF !important; }
+
+.bg-hover-success:hover {
+  background-color: #8DCC10 !important; }
+
+.bg-hover-white:hover {
+  background-color: #fff !important; }
+
+.text-hover-danger:hover {
+  color: #FF3E30 !important; }
+
+.text-hover-primary:hover {
+  color: #3366FF !important; }
+
+.text-hover-secondary:hover {
+  color: #091A7A !important; }
+
+.text-hover-light:hover {
+  color: #F0F2F7 !important; }
+
+.text-hover-info:hover {
+  color: #00B6FF !important; }
+
+.text-hover-success:hover {
+  color: #8DCC10 !important; }
+
+.text-hover-white:hover {
+  color: #fff !important; }
+
+.box-hover {
+  transition: all 0.2s ease-in-out; }
+  .box-hover:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px; }
+
 /* ============================================== 
   1. Header Area 
 ============================================== */

@@ -287,4 +287,81 @@ blockquote {
   }
   p{ display: inline;}
 }
- 
+ .bg-hover-danger {
+   &:hover {
+     background-color: $danger!important;
+   }
+ }
+ .bg-hover-primary {
+  &:hover {
+    background-color: $primary!important;
+  }
+}
+.bg-hover-secondary {
+  &:hover {
+    background-color: $secondary!important;
+  }
+}
+.bg-hover-light {
+  &:hover {
+    background-color: $light!important;
+  }
+}
+.bg-hover-info {
+  &:hover {
+    background-color: $info!important;
+  }
+}
+.bg-hover-success {
+  &:hover {
+    background-color: $success!important;
+  }
+}
+.bg-hover-white {
+  &:hover {
+    background-color: $white!important;
+  }
+}
+
+.text-hover-danger {
+  &:hover {
+   color: $danger!important;
+  }
+}
+.text-hover-primary {
+ &:hover {
+  color: $primary!important;
+ }
+}
+.text-hover-secondary {
+ &:hover {
+  color: $secondary!important;
+ }
+}
+.text-hover-light {
+ &:hover {
+  color: $light!important;
+ }
+}
+.text-hover-info {
+ &:hover {
+  color: $info!important;
+ }
+}
+.text-hover-success {
+ &:hover {
+  color: $success!important;
+ }
+}
+.text-hover-white {
+ &:hover {
+  color: $white!important;
+ }
+}
+
+.box-hover{
+  transition: $transition-base;
+  &:hover{ 
+    box-shadow:$box-shadow-lg;
+ }
+}
