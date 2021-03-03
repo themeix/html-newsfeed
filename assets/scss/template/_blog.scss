@@ -226,7 +226,8 @@
   position:absolute;
   z-index: 2;
   bottom: 0;
-  h2 {
+  width: 100%;
+  h2, h3, h4, h5, h6 {
     padding-bottom: 15px;
     padding-top: 10px;
     a {

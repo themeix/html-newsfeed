@@ -15,12 +15,15 @@
    .brand-logo{
      width: 260px;
     margin: 0 auto 25px; 
-    display:block;
+    display:block; 
+    img {
+        max-width: 100%;
+    }
    }
    .login-box{
         border-radius: 6px;
         padding: 40px 30px;
-        background-color: $light;
+      
         box-shadow: $box-shadow-lg;
         border: solid 1px rgba(0,0,0,0.2);
        .login-form{
@@ -35,11 +38,4 @@
        }
    }
 }
-.body-shape{
-
-    background-image: url(../images/body-shape.svg);
-    background-repeat: no-repeat;
-    background-size: 1200px;
-    background-position: right -300px top -200px;
-}
-
+ 
