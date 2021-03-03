@@ -131,7 +131,7 @@
       } 
 
 }
-#accordion{ 
+#accordion-faq{ 
     .card{
       border:0; 
       .card-header{
@@ -163,4 +163,8 @@
        }
       }
     }
+}
+
+.accordion-flush .accordion-button {
+  color: $secondary;
 }

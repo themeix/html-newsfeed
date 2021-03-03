@@ -29,18 +29,7 @@ body::-webkit-scrollbar-thumb {
 .bg-primary-light {
   background-color: lighten($secondary, 35%);
 }
-button,
-a.btn,.badge { 
-    i[class*='icofont']{    
-      margin-right:.5rem; 
-    } 
-    &:focus,
-    &:active,
-    &:hover {
-        box-shadow: none !important; 
-        outline: none;
-    }
-}
+ 
 .btn-link.focus, .btn-link:focus, 
 .btn-link:hover{
   text-decoration:none;

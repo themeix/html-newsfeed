@@ -7532,17 +7532,6 @@ body::-webkit-scrollbar-thumb {
 .bg-primary-light {
   background-color: #445ef1; }
 
-button i[class*='icofont'],
-a.btn i[class*='icofont'], .badge i[class*='icofont'] {
-  margin-right: .5rem; }
-
-button:focus, button:active, button:hover,
-a.btn:focus,
-a.btn:active,
-a.btn:hover, .badge:focus, .badge:active, .badge:hover {
-  box-shadow: none !important;
-  outline: none; }
-
 .btn-link.focus, .btn-link:focus,
 .btn-link:hover {
   text-decoration: none; }
@@ -8153,6 +8142,10 @@ blockquote {
     margin-right: 1rem;
     -o-object-fit: cover;
        object-fit: cover; }
+  .author-name-full .social-icon i {
+    color: #bbc4fa; }
+    .author-name-full .social-icon i:hover {
+      color: #FF3E30; }
 
 .blog-style1 {
   border: 0;
@@ -8500,27 +8493,30 @@ ul.entry-comment .comment-content ul, ul.entry-comment .comment-content ol {
     .support-filter-item input:checked ~ label ul li {
       color: #F0F2F7; }
 
-#accordion .card {
+#accordion-faq .card {
   border: 0; }
-  #accordion .card .card-header {
+  #accordion-faq .card .card-header {
     border: 0;
     padding: 0; }
-    #accordion .card .card-header button {
+    #accordion-faq .card .card-header button {
       width: 100%;
       text-align: left;
       text-decoration: none; }
-      #accordion .card .card-header button:after {
+      #accordion-faq .card .card-header button:after {
         float: right;
         position: relative;
         top: .1rem; }
-      #accordion .card .card-header button[aria-expanded="false"]:after {
+      #accordion-faq .card .card-header button[aria-expanded="false"]:after {
         content: '\f068';
         font-family: "Font Awesome 5 Free";
         font-weight: 900; }
-      #accordion .card .card-header button[aria-expanded="true"]:after {
+      #accordion-faq .card .card-header button[aria-expanded="true"]:after {
         content: '\f067';
         font-family: "Font Awesome 5 Free";
         font-weight: 900; }
+
+.accordion-flush .accordion-button {
+  color: #091A7A; }
 
 /* ============================================== 
   1. Contact Area 
@@ -8541,6 +8537,9 @@ ul.entry-comment .comment-content ul, ul.entry-comment .comment-content ol {
     right: 0;
     border-top-right-radius: .2rem;
     border-top-left-radius: .2rem; }
+
+.contact-form textarea {
+  height: 11em; }
 
 /* ============================================== 
   1. Login Area 
@@ -8631,6 +8630,9 @@ ul.entry-comment .comment-content ul, ul.entry-comment .comment-content ol {
   .footer-back:hover {
     color: #fff;
     background-color: #3366FF; }
+
+.footer-logo {
+  max-height: 30px; }
 
 /* ============================================== 
   Responsive CSS 
