@@ -352,7 +352,11 @@
               font-weight:$font-weight-bold; 
               border-right:$border-width dotted $primary ;    
             }  
+            &:last-child {
+              margin-bottom: 0;
+            }
           }
+         
        }
     }
 }
