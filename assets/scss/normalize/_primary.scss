@@ -35,7 +35,7 @@ body::-webkit-scrollbar-thumb {
   }
 }
 .bg-primary-light {
-  background-color: lighten($secondary, 35%);
+  background-color: $gray;
 }
  
 .btn-link.focus, .btn-link:focus, 

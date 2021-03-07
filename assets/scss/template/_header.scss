@@ -20,7 +20,7 @@
     .dropdown{
       a.dropdown-toggle{
         &:after{
-          color:lighten($secondary, 60%);
+          color:$body-color;
         }
       }
       .dropdown-menu{ 
@@ -38,7 +38,7 @@
            float: right;    
            position:relative;
            top: .6rem;  
-           color:lighten($secondary, 60%);
+           color:$gray;
          }
       }
     }
@@ -47,8 +47,7 @@
       .list-inline {
         padding-left: 0;
         list-style: none;
-        border-left: 1px dashed $danger;
-        padding-left: 15px;
+        
     }
       li {
         a{
@@ -266,8 +265,7 @@
     >a{
       padding:0.8rem 1.4rem !important;
       color:$secondary;      
-      font-weight:$font-weight-bold; 
-      text-transform: uppercase;
+      font-weight:$font-weight-bold;  
       font-size: 15px;     
       &:hover{     
          

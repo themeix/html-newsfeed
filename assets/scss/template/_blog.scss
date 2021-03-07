@@ -20,7 +20,7 @@
   font-size: 0.875rem;
   font-weight: 700;
   svg {
-      fill: lighten($secondary, 60%);
+      fill: $gray;
       width: 12px;
       height: 12px;
       margin-left: 4px;
@@ -145,7 +145,7 @@
     }
     .social-icon {
       i {
-        color: lighten($secondary, 60%);
+        color: $gray;
         &:hover {
           color: $danger;
         }

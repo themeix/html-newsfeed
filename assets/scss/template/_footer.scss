@@ -17,7 +17,8 @@
 
             .icon {                
                 display: inline-block;
-                color:lighten($secondary, 65%);
+                color:$gray;
+                opacity: 0.5;
                 margin-right: 10px;
              
             }
@@ -36,7 +37,7 @@ i {
         }
     }
     .icon-style-1 {
-      color:lighten($secondary, 65%);
+      color:$gray;
       margin-right: 10px;
       transition: all ease 500ms;
     }
