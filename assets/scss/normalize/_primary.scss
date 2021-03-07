@@ -26,6 +26,14 @@ body::-webkit-scrollbar-thumb {
 .badge {
   color: $white!important;
 }
+.z-index-10 {
+  z-index: 10;
+}
+.themeix-ads {
+  img {
+    max-width: 100%;
+  }
+}
 .bg-primary-light {
   background-color: lighten($secondary, 35%);
 }

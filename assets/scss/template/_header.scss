@@ -318,15 +318,25 @@
             }
         }
         .mean-nav{
-            background-color:$light;
+            background-color:$white;
             box-shadow:$box-shadow;
             position: absolute;
             margin-top: 0.8rem;
             overflow-y: auto;
             max-height: 80vh;
+            >ul{
+              >li {
+                &:first-child{
+                  border-top:0;
+                }
+              }
+            }
             ul{
                 border:0;
+               
+                
                 li{
+                   
                     a{
                        font-size: unset;
                        padding: .8rem 1rem !important;
@@ -361,6 +371,7 @@
                            border-bottom:0;
                       }
                   }
+                 
                 }
             }
         }       
