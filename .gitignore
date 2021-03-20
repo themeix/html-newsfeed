@@ -1,7 +1,6 @@
 # See http://help.github.com/ignore-files/ for more about ignoring files.
 
-# install scripts
-init_wp
+dist
 
 # editor
 /nbproject/private/

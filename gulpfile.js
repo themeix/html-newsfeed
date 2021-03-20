@@ -41,6 +41,7 @@
     ];
 	
     var Production_CSS_Files = [
+
     './dist/production/assets/css/all.min.css',
     './dist/production/assets/css/slick.css',
     './dist/production/assets/css/prism.css',
@@ -67,7 +68,8 @@
 	'./dist/production/assets/js/app.js'
  
     ];	
-/*
+ 
+    /*
 =============================
 	Include Gulp & Plugins
 =============================
@@ -120,7 +122,7 @@
     gulp.task('copy_all_files', function(done) {
         return gulp.src([
                 './**/*',
-                '!.editorconfig',
+      
                 '!.jshintignore',
                 '!.jshintrc',
                 '!bower.json',
@@ -239,7 +241,7 @@
     gulp.task('zip', function(done) {
         gulp.src([
                 './**/*',
-                '.editorconfig',
+
                 '.jshintignore',
                 '.jshintrc',
                 '!.gitattributes',
