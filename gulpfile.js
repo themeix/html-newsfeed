@@ -12,7 +12,7 @@
 	Configure Options & Files 
 =============================
 */
-    var File_Name = 'html-buzzfeednews.zip';
+    var File_Name = 'html-newsfeed.zip';
     var CSS_Files = [
  
 	'./node_modules/@fortawesome/fontawesome-free/css/all.min.css',

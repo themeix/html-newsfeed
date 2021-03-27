@@ -3,13 +3,14 @@
 
 
     /*  Fixed Header*/
-    $(window).scroll(function() {
+    $(window).on('scroll', function() {
         if ($(this).scrollTop() > 210) {
             $(".header-navbar-bottom").addClass("fixed");
         } else {
             $(".header-navbar-bottom").removeClass("fixed");
         }
-    });
+    }
+    );
     /*  Preloader */
     $(window).on('load', function() {
         var preLoder = $(".preloader");
@@ -75,7 +76,7 @@ $('.newsticker-list').ticker({
 
     });
     // fitvideo
-/*$(".container").fitVids();*/
+    /*$(".container").fitVids();*/
     /*  Scrolltop  */
     function scrolltop() {
 
@@ -117,9 +118,14 @@ $('.newsticker-list').ticker({
       return new bootstrap.Tooltip(tooltipTriggerEl)
     })
     AOS.init({
-        // Global settings:
-        duration: 800, // values from 0 to 3000, with step 50ms
-        once: true, // whether animation should happen only once - while scrolling down
-      });
+      // Global settings:
+      duration: 800, // values from 0 to 3000, with step 50ms
+      once: true, // whether animation should happen only once - while scrolling down
+    });
+
+	/*  Footer full year */
+  $('#spanYear').html(new Date().getFullYear());
+
+
 
 }(jQuery));
