@@ -266,7 +266,15 @@
       padding:0.8rem 1.4rem !important;
       color:$secondary;      
       font-weight:$font-weight-bold;  
-      font-size: 15px;     
+      font-size: 15px; 
+position: relative;	 
+>span {
+font-size: 10px;
+    position: absolute;
+    top: 7px;
+    color: $danger;
+    right: 0;
+} 
       &:hover{     
          
         color:$danger;

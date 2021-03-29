@@ -7979,7 +7979,14 @@ blockquote {
   padding: 0.8rem 1.4rem !important;
   color: #414141;
   font-weight: 700;
-  font-size: 15px; }
+  font-size: 15px;
+  position: relative; }
+  .header-navbar-bottom .navbar-nav > li > a > span {
+    font-size: 10px;
+    position: absolute;
+    top: 7px;
+    color: #ff3e30;
+    right: 0; }
   .header-navbar-bottom .navbar-nav > li > a:hover {
     color: #ff3e30; }
 
