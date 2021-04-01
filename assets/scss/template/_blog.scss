@@ -196,12 +196,12 @@
       img {
         border-radius: $border-radius; 
       }
-        width: calc(42.85714% - (1.5rem/2)); 
+        width: 100%; 
         margin-right: 1rem;
     }
     .card-body {
       border-radius: $border-radius; 
-        width: calc(57.14286% - (1.5rem/2));
+      width: 100%; 
         padding:1rem;
         h4 {
           padding-bottom: 15px;
@@ -260,6 +260,7 @@
 .blog-style4 {
   .blog-post-image img {
     max-height: 180px;
+    width: 100%;
     object-fit: cover;
     border-radius: $border-radius;
 }
@@ -278,7 +279,7 @@
       }
     }
     .wrapper {
-        padding:2rem;
+        padding:1.2rem;
     }
      .tag-cloud{
       margin: 0;

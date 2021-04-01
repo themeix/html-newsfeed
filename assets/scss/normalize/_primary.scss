@@ -7,7 +7,9 @@
 html {
     scroll-behavior: smooth;
 }
- 
+.container-fluid {
+  max-width: 1700px;
+}
 body::-webkit-scrollbar {
     width: .5rem;
 }

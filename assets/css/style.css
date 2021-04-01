@@ -3,10 +3,11 @@
 [Master Stylesheet]
 
 Project:    Newsfeed - Responsive News Magazine Bootstrap 5 Site Template
-Version:    1.0.1
+Template URL : https://themeix.com/product/newsfeed-news-magazine-website-html-site-template/
+Version:    2.0.0
 Created:  26/03/21
 Author Name:  themeix
-Primary use:  blog, news, magazine template
+Primary use:  blog, news, magazine
 -------------------------------------------------------------------*/
 /*------------------------------------------------------------------
 [Table of contents]
@@ -7514,6 +7515,15 @@ textarea.form-control-lg {
 html {
   scroll-behavior: smooth; }
 
+
+.container-fluid,
+.container-sm,
+.container-md,
+.container-lg,
+.container-xl,
+.container-xxl {
+  max-width: 1700px; }
+
 body::-webkit-scrollbar {
   width: .5rem; }
 
@@ -8199,13 +8209,13 @@ blockquote {
     margin-right: .5rem;
     margin-bottom: .5rem; }
   .blog-style2 .feature-image {
-    width: calc(42.85714% - (1.5rem/2));
+    width: 100%;
     margin-right: 1rem; }
     .blog-style2 .feature-image img {
       border-radius: 8px; }
   .blog-style2 .card-body {
     border-radius: 8px;
-    width: calc(57.14286% - (1.5rem/2));
+    width: 100%;
     padding: 1rem; }
     .blog-style2 .card-body h4, .blog-style2 .card-body .h4 {
       padding-bottom: 15px; }
@@ -8240,6 +8250,7 @@ blockquote {
 
 .blog-style4 .blog-post-image img {
   max-height: 180px;
+  width: 100%;
   -o-object-fit: cover;
      object-fit: cover;
   border-radius: 8px; }
@@ -8253,7 +8264,7 @@ blockquote {
     .sidebar-widget .blog-style5:last-child {
       margin-bottom: 0; }
   .sidebar-widget .wrapper {
-    padding: 2rem; }
+    padding: 1.2rem; }
   .sidebar-widget .tag-cloud {
     margin: 0; }
     .sidebar-widget .tag-cloud li a {

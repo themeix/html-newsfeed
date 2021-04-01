@@ -21,7 +21,7 @@
 
       $('#main_nav').meanmenu({
         meanScreenWidth: "991",
-        meanMenuContainer: '.header-navbar-bottom .container',  
+        meanMenuContainer: '.themeix-menu-selector',  
         meanMenuOpen: "<span></span><span></span><span></span>",
         meanMenuClose: "<span></span><span></span><span></span>",
        siteLogo: "<a class='navbar-mobile' href='index.html'><img src='assets/images/header-brand.png' alt='images'></a>",
