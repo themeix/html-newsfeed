@@ -8642,6 +8642,47 @@ ul.entry-comment .comment-content ul, ul.entry-comment .comment-content ol {
 .contact-form textarea {
   height: 11em; }
 
+/* ========================================================== */
+/* 			                Intro Page         */
+/* ========================================================== */
+.intro-area {
+  padding-top: 7rem;
+  padding-bottom: 7rem; }
+
+.intro-to-action-area {
+  padding-top: 7rem;
+  padding-bottom: 7rem; }
+
+.demos-icon img {
+  height: 25px;
+  float: right;
+  opacity: 0;
+  transition: .5s; }
+
+.demos-link:hover img {
+  opacity: 1;
+  transition: .5s; }
+
+.demos-images {
+  transition: 0.4s;
+  border-radius: 20px; }
+
+.demos-images img {
+  border-radius: 20px !important; }
+
+.demos-images:hover {
+  transform: translateY(-15px);
+  transition: 0.4s; }
+
+.demos-countent {
+  padding: 40px;
+  box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.05);
+  border-radius: 20px; }
+
+.py-lg-11 {
+  padding-top: 7rem !important;
+  padding-bottom: 7rem !important; }
+
 /* ============================================== 
   8. Footer Area 
 ============================================== */
